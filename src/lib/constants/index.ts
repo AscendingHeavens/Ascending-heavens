@@ -35,77 +35,82 @@ export const fadeUp: Variants = {
 export const basePricing: BaseProject[] = [
   {
     projectType: "Landing Pages",
-    priceRange: { inr: "₹20K – ₹60K", usd: "$240 – $720" },
-    details: "Next.js, Tailwind, basic SEO, contact forms"
+    priceRange: { inr: "₹25K – ₹50K", usd: "$800 – $1,800" },
+    details: "Single page, conversion-focused layout, contact form, basic SEO"
   },
   {
     projectType: "Corporate Websites",
-    priceRange: { inr: "₹40K – ₹80K", usd: "$480 – $960" },
-    details: "Multi-page site, blog, CMS integration"
+    priceRange: { inr: "₹50K – ₹1.2L", usd: "$1,800 – $4,000" },
+    details: "Multi-page website, CMS, blog, on-page SEO, lead capture forms"
   },
   {
     projectType: "E-Commerce (Basic)",
-    priceRange: { inr: "₹75K – ₹1.5L", usd: "$900 – $1,800" },
-    details: "Product pages, checkout, payment gateway, CRM"
+    priceRange: { inr: "₹1L – ₹2L", usd: "$3,500 – $7,000" },
+    details: "Product catalogue, cart, checkout, payment gateway, order management"
   },
   {
     projectType: "E-Commerce (Advanced)",
-    priceRange: { inr: "₹1.5L – ₹3L", usd: "$1,800 – $3,600" },
-    details: "Multi-vendor, custom dashboard, inventory mgmt"
+    priceRange: { inr: "From ₹2.5L", usd: "From $9,000" },
+    details: "Multi-vendor, inventory management, custom dashboards, vendor payouts"
   },
   {
     projectType: "CRM & ERP Systems",
-    priceRange: { inr: "₹2L – ₹5L+", usd: "$2,400 – $6,000+" },
-    details: "Custom business solutions, role-based access, automation"
+    priceRange: { inr: "From ₹4L", usd: "From $12,000" },
+    details: "Custom business solutions, workflow automation, role-based access, reporting"
   },
   {
     projectType: "Custom SaaS MVPs",
-    priceRange: { inr: "₹3L – ₹8L+", usd: "$3,600 – $9,600+" },
-    details: "Full SaaS apps with multi-tenant support"
-  },
-  {
-    projectType: "Marketing Websites",
-    priceRange: { inr: "₹30K – ₹70K", usd: "$360 – $840" },
-    details: "SEO-optimized, conversion-focused sites"
+    priceRange: { inr: "From ₹6L", usd: "From $18,000" },
+    details: "Multi-tenant architecture, authentication, subscription billing, admin console"
   },
   {
     projectType: "Web Apps (Custom Software)",
-    priceRange: { inr: "₹2L – ₹6L+", usd: "$2,400 – $7,200+" },
-    details: "Bespoke solutions for startups & enterprises"
+    priceRange: { inr: "From ₹4L", usd: "From $12,000" },
+    details: "Bespoke software built around business workflows, integrations and automation"
   }
 ];
 
 // Add-ons
 export const addOns: AddOnService[] = [
   {
+    service: "Branding",
+    pricing: { inr: "₹20K – ₹50K", usd: "$600 – $1,500" },
+    details: "Logo, colour palette, typography, basic brand guidelines"
+  },
+  {
     service: "Advanced SEO & Content Strategy",
-    pricing: { inr: "₹15K – ₹30K", usd: "$180 – $360" },
-    details: "SEO audit, keyword research, blog setup"
+    pricing: { inr: "₹20K – ₹40K", usd: "$600 – $1,200" },
+    details: "SEO audit, keyword research, content strategy, blog setup"
   },
   {
     service: "Marketing & Lead Generation",
-    pricing: { inr: "₹25K – ₹50K", usd: "$300 – $600" },
-    details: "AI lead scoring, automation tools"
+    pricing: { inr: "₹30K – ₹60K", usd: "$1,000 – $2,000" },
+    details: "Lead funnels, CRM integration, email automation and lead workflows"
   },
   {
-    service: "Cloud Scaling & DB Optimization",
-    pricing: { inr: "₹30K – ₹80K", usd: "$360 – $960" },
-    details: "High-traffic site optimization"
-  },
-  {
-    service: "DevOps & CI/CD Pipelines",
-    pricing: { inr: "₹20K – ₹60K", usd: "$240 – $720" },
-    details: "Automated deployments, infra setup"
+    service: "Analytics & Dashboards",
+    pricing: { inr: "₹30K – ₹75K", usd: "$1,000 – $2,500" },
+    details: "Event tracking, conversion analytics, custom reporting dashboards"
   },
   {
     service: "AI & Automation Features",
-    pricing: { inr: "₹50K+", usd: "$600+" },
-    details: "AI chatbots, automation, predictive analytics"
+    pricing: { inr: "From ₹75K", usd: "From $2,500" },
+    details: "AI chatbots, lead scoring, document processing, predictive analytics"
+  },
+  {
+    service: "Cloud Scaling & DB Optimization",
+    pricing: { inr: "₹40K – ₹1L", usd: "$1,200 – $3,500" },
+    details: "Query optimization, caching, infrastructure scaling and performance improvements"
+  },
+  {
+    service: "DevOps & CI/CD Pipelines",
+    pricing: { inr: "₹30K – ₹75K", usd: "$1,000 – $2,500" },
+    details: "Automated deployments, infrastructure setup, monitoring and CI/CD pipelines"
   },
   {
     service: "Mobile App (React Native/Flutter)",
-    pricing: { inr: "₹1L – ₹3L", usd: "$1,200 – $3,600" },
-    details: "Mobile version of the web product"
+    pricing: { inr: "From ₹2L", usd: "From $6,000" },
+    details: "iOS and Android companion application for your web product"
   }
 ];
 
@@ -113,23 +118,23 @@ export const addOns: AddOnService[] = [
 export const smartBundles: BundlePackage[] = [
   {
     bundle: "Startup Booster",
-    includes: "Business Website + Branding + SEO + Lead Gen",
-    discountedPrice: { inr: "₹60K (Save ₹15K)", usd: "$720 (Save $180)" }
+    includes: "Business Website + Branding + SEO & Content Strategy",
+    discountedPrice: { inr: "From ₹78K (Save ₹12K)", usd: "From $2,600 (Save $400)" }
   },
   {
     bundle: "E-Com Pro",
-    includes: "E-Commerce + CRM + Advanced Analytics",
-    discountedPrice: { inr: "₹1.75L (Save ₹25K)", usd: "$2,100 (Save $300)" }
+    includes: "E-Commerce Store + Analytics & Dashboards + Lead Generation",
+    discountedPrice: { inr: "From ₹1.4L (Save ₹20K)", usd: "From $4,800 (Save $700)" }
+  },
+  {
+    bundle: "Business Ops Suite",
+    includes: "Custom Web App + Marketing Automation + AI Features",
+    discountedPrice: { inr: "From ₹4.5L (Save ₹55K)", usd: "From $14,000 (Save $1,500)" }
   },
   {
     bundle: "SaaS Growth Pack",
-    includes: "Multi-Tenant SaaS + Cloud Scaling + DevOps",
-    discountedPrice: { inr: "₹3.5L (Save ₹50K)", usd: "$4,200 (Save $600)" }
-  },
-  {
-    bundle: "Enterprise Suite",
-    includes: "CRM + Marketing Automation + AI Analytics",
-    discountedPrice: { inr: "₹5L+", usd: "$6,000+" }
+    includes: "SaaS MVP + DevOps & CI/CD + Performance Optimization",
+    discountedPrice: { inr: "From ₹6L (Save ₹70K)", usd: "From $18,000 (Save $2,200)" }
   }
 ];
 
